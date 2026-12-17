@@ -36,7 +36,6 @@ export default {
     target.searchParams.set("utm_campaign", known ? sku : "unknown");
     // Params that arrive in the scanned URL win over the defaults above.
     url.searchParams.forEach((value, key) => target.searchParams.set(key, value));
-
     return new Response(null, {
       status: 302,
       headers: {
