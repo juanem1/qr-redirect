@@ -1,0 +1,8 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "qr-redirect",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  // Keep STORE and DESTINATIONS managed from the Cloudflare dashboard.
+  "keep_vars": true
+}
